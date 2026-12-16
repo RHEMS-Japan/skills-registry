@@ -15,7 +15,7 @@ repo の AGENTS / 承認ルールに従う。ドメイン固有のコマンド�
 呼び出し元 repo の domain skill / runbook / local AGENTS を使う。system-overview-docs と
 併用してよい。
 
-https://raw.githubusercontent.com/RHEMS-Japan/skills-registory/main/skills/systematic-investigation/SKILL.md
+https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/systematic-investigation/SKILL.md
 
 ## system-overview-docs
 
@@ -26,10 +26,10 @@ https://raw.githubusercontent.com/RHEMS-Japan/skills-registory/main/skills/syste
 既存 generator・ローカル doc spec を優先し、不要なツール依存を増やさない。特定のファイル
 パス・フォーマットを必須にしない。systematic-investigation と併用してよい。
 
-https://raw.githubusercontent.com/RHEMS-Japan/skills-registory/main/skills/system-overview-docs/SKILL.md
+https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/system-overview-docs/SKILL.md
 
 ## redmine-reporting
 
 Redmine への作業報告の書き方。人間が読む報告を短く保ち、詳細な証跡は repo に残す。
 
-https://raw.githubusercontent.com/RHEMS-Japan/skills-registory/main/skills/redmine-reporting/SKILL.md
+https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/redmine-reporting/SKILL.md
