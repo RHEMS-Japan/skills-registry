@@ -30,6 +30,12 @@ https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/system
 
 ## redmine-reporting
 
-Redmine への作業報告の書き方。人間が読む報告を短く保ち、詳細な証跡は repo に残す。
+Redmine への作業結果・完了報告の書き方。具体的な変更対象、検証結果、未確認事項を本文に残し、詳細な証跡は repo へのリンクで示す。
 
 https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/redmine-reporting/SKILL.md
+
+## redmine-planning
+
+Redmine への作業計画の書き方。目的、具体的な変更対象、作業手順、影響範囲、検証・完了条件、切り戻し方針を整理する。計画の作成と実行承認を区別する。
+
+https://raw.githubusercontent.com/RHEMS-Japan/skills-registry/main/skills/redmine-planning/SKILL.md
